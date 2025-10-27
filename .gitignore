@@ -1,0 +1,10 @@
+# Ignore environment files
+.env
+# Ignore Python cache and log files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+logs/
+airflow_logs/
+tmp/
